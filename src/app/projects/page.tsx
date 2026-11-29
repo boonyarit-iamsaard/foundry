@@ -65,7 +65,7 @@ export default async function Page({ searchParams }: ProjectsPageProps) {
           {filteredResource.length === 0 ? (
             <EmptySlot className="min-h-48">
               <div className="space-y-1 text-center">
-                <p className="font-bold font-display text-2xl uppercase">
+                <p className="font-display text-2xl font-bold uppercase">
                   Nothing in this slot
                 </p>
                 <p>

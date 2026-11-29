@@ -33,13 +33,13 @@ export function ArticleCard({
   style,
 }: ArticleCardProps) {
   const meta = (
-    <p className="flex flex-wrap gap-x-3 text-muted-foreground text-sm tabular-nums">
+    <p className="text-muted-foreground flex flex-wrap gap-x-3 text-sm tabular-nums">
       <time dateTime={new Date(article.date).toISOString()}>
         {formatDate(article.date)}
       </time>
       <span>{article.metadata.readingTime} min read</span>
       {article.status === 'draft' ? (
-        <span className="font-semibold text-destructive">Draft</span>
+        <span className="text-destructive font-semibold">Draft</span>
       ) : null}
     </p>
   );
@@ -69,7 +69,7 @@ export function ArticleCard({
       )}
     >
       {compact ? null : (
-        <div className="relative aspect-[16/9] border-rim border-b sm:aspect-auto sm:border-r sm:border-b-0">
+        <div className="border-rim relative aspect-[16/9] border-b sm:aspect-auto sm:border-r sm:border-b-0">
           <Image
             src={article.cover}
             alt=""

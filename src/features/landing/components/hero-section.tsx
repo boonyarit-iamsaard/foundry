@@ -44,7 +44,7 @@ export function HeroSection() {
                 <br />
                 Iamsa-ard
               </h1>
-              <p className="font-medium text-lg text-muted-foreground">
+              <p className="text-muted-foreground text-lg font-medium">
                 Software Engineer · Bangkok, Thailand
               </p>
             </div>
@@ -59,7 +59,7 @@ export function HeroSection() {
           {/* Contact shares the name's plate, so the two never have to match
               heights; a rim rule divides them, across on a phone and down on
               a wide screen, with the actions level with the story's end. */}
-          <div className="flex flex-col justify-end gap-6 border-rim border-t pt-8 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-10">
+          <div className="border-rim flex flex-col justify-end gap-6 border-t pt-8 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-10">
             <h2 className="type-card-title">Want to talk?</h2>
             <div className="space-y-5">
               <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
@@ -74,7 +74,7 @@ export function HeroSection() {
               <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
                 <a
                   href={emailHref}
-                  className="text-muted-foreground text-sm underline decoration-transparent underline-offset-4 hover:text-foreground hover:decoration-(--link-line)"
+                  className="text-muted-foreground hover:text-foreground text-sm underline decoration-transparent underline-offset-4 hover:decoration-(--link-line)"
                 >
                   {email}
                 </a>
@@ -106,7 +106,7 @@ export function HeroSection() {
         ))}
 
         <div className="order-last flex flex-wrap items-center justify-between gap-x-6 gap-y-3 sm:order-none sm:col-span-2 lg:col-span-12">
-          <p className="max-w-[62ch] text-muted-foreground">
+          <p className="text-muted-foreground max-w-[62ch]">
             Like a hangar tool board: every piece of work hangs in its own
             outlined place.
           </p>

@@ -70,7 +70,7 @@ function SocialLinkAnchor({ link, className }: SocialLinkAnchorProps) {
       href={link.href}
       {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
       className={cn(
-        'stamp inline-flex items-center gap-2 underline decoration-2 decoration-transparent underline-offset-[6px] transition-colors duration-200 hover:decoration-(--link-line)',
+        'stamp inline-flex items-center gap-2 underline decoration-transparent decoration-2 underline-offset-[6px] transition-colors duration-200 hover:decoration-(--link-line)',
         className,
       )}
     >

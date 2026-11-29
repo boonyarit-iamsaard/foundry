@@ -29,7 +29,7 @@ export default function NotFound() {
           </div>
         </div>
         <EmptySlot code="404" className="aspect-[4/3]">
-          <span className="font-display font-extrabold text-[clamp(3.5rem,9vw,7rem)] uppercase leading-none tracking-[0.04em]">
+          <span className="font-display text-[clamp(3.5rem,9vw,7rem)] leading-none font-extrabold tracking-[0.04em] uppercase">
             Missing
           </span>
         </EmptySlot>

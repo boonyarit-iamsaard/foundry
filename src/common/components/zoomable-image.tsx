@@ -99,7 +99,7 @@ export function ZoomableImage({
             className="absolute inset-0 cursor-zoom-in"
             onClick={() => dialogRef.current?.showModal()}
           >
-            <span className="absolute right-2 bottom-2 grid size-8 place-items-center rounded-sm border border-rim bg-plate text-muted-foreground">
+            <span className="border-rim bg-plate text-muted-foreground absolute right-2 bottom-2 grid size-8 place-items-center rounded-sm border">
               <Maximize2Icon aria-hidden className="size-4" />
             </span>
           </button>
@@ -127,7 +127,7 @@ export function ZoomableImage({
               <button
                 type="button"
                 aria-label="Close"
-                className="absolute top-3 right-3 grid size-10 cursor-pointer place-items-center rounded-sm border border-rim bg-plate text-foreground hover:bg-muted"
+                className="border-rim bg-plate text-foreground hover:bg-muted absolute top-3 right-3 grid size-10 cursor-pointer place-items-center rounded-sm border"
                 onClick={closeDialog}
               >
                 <XIcon aria-hidden className="size-6" />

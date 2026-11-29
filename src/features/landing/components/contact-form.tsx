@@ -49,7 +49,7 @@ export function ContactForm() {
           <h3
             ref={confirmationRef}
             tabIndex={-1}
-            className="font-bold font-display text-[1.875rem] uppercase leading-[0.95] focus:outline-none"
+            className="font-display text-[1.875rem] leading-[0.95] font-bold uppercase focus:outline-none"
           >
             Message sent
           </h3>

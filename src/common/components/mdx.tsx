@@ -19,7 +19,7 @@ const sharedComponents: MDXComponents = {
   h2: ({ className, children, ...props }: ComponentProps<'h2'>) => (
     <h2
       className={cn(
-        'mt-14 mb-4 font-bold font-sans text-2xl leading-[1.2] tracking-[-0.01em] first:mt-0 sm:text-[2rem] sm:leading-[1.15]',
+        'mt-14 mb-4 font-sans text-2xl leading-[1.2] font-bold tracking-[-0.01em] first:mt-0 sm:text-[2rem] sm:leading-[1.15]',
         className,
       )}
       {...props}
@@ -30,7 +30,7 @@ const sharedComponents: MDXComponents = {
   h3: ({ className, children, ...props }: ComponentProps<'h3'>) => (
     <h3
       className={cn(
-        'mt-10 mb-3 font-bold font-sans text-[1.375rem] leading-[1.3] tracking-[-0.005em]',
+        'mt-10 mb-3 font-sans text-[1.375rem] leading-[1.3] font-bold tracking-[-0.005em]',
         className,
       )}
       {...props}
@@ -58,7 +58,7 @@ const sharedComponents: MDXComponents = {
   ul: ({ className, ...props }: ComponentProps<'ul'>) => (
     <ul
       className={cn(
-        'my-6 ml-6 text-lg leading-relaxed [list-style-type:square] marker:text-foreground/60 [&>li]:mt-2 [&>li]:pl-1',
+        'marker:text-foreground/60 my-6 ml-6 [list-style-type:square] text-lg leading-relaxed [&>li]:mt-2 [&>li]:pl-1',
         className,
       )}
       {...props}
@@ -78,14 +78,14 @@ const sharedComponents: MDXComponents = {
   ),
   hr: ({ className, ...props }: ComponentProps<'hr'>) => (
     <hr
-      className={cn('my-12 border-0 border-rim border-t', className)}
+      className={cn('border-rim my-12 border-0 border-t', className)}
       {...props}
     />
   ),
   blockquote: ({ className, ...props }: ComponentProps<'blockquote'>) => (
     <blockquote
       className={cn(
-        'my-8 border-foreground/40 border-l pl-6 text-muted-foreground italic [&>p]:mb-2',
+        'border-foreground/40 text-muted-foreground my-8 border-l pl-6 italic [&>p]:mb-2',
         className,
       )}
       {...props}
@@ -94,7 +94,7 @@ const sharedComponents: MDXComponents = {
   code: ({ className, ...props }: ComponentProps<'code'>) => (
     <code
       className={cn(
-        'not-[pre>code]:rounded-[3px] not-[pre>code]:bg-muted not-[pre>code]:px-1.5 not-[pre>code]:py-0.5 font-mono not-[pre>code]:text-[0.875em]',
+        'not-[pre>code]:bg-muted font-mono not-[pre>code]:rounded-[3px] not-[pre>code]:px-1.5 not-[pre>code]:py-0.5 not-[pre>code]:text-[0.875em]',
         className,
       )}
       {...props}
@@ -103,7 +103,7 @@ const sharedComponents: MDXComponents = {
   pre: ({ className, ...props }: ComponentProps<'pre'>) => (
     <pre
       className={cn(
-        'my-6 overflow-x-auto rounded-md border border-rim p-5 font-mono text-sm leading-relaxed',
+        'border-rim my-6 overflow-x-auto rounded-md border p-5 font-mono text-sm leading-relaxed',
         className,
       )}
       {...props}

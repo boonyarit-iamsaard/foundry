@@ -16,7 +16,7 @@ export function CallToActionSection() {
           <h2 id="contact-heading" className="type-headline">
             Write to me
           </h2>
-          <p className="max-w-[44ch] text-lg text-muted-foreground">
+          <p className="text-muted-foreground max-w-[44ch] text-lg">
             The message comes straight to my inbox.
           </p>
           <ResumeDownloadButton />

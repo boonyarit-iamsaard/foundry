@@ -53,7 +53,7 @@ export function ProjectCard({
     >
       <div
         className={cn(
-          'relative aspect-[16/9] border-rim border-b',
+          'border-rim relative aspect-[16/9] border-b',
           wide && 'sm:aspect-auto sm:border-r sm:border-b-0',
         )}
       >
@@ -105,7 +105,7 @@ export function ProjectCard({
                 href={project.preview}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="tape-link relative z-20 inline-flex items-center gap-1 font-semibold text-sm"
+                className="tape-link relative z-20 inline-flex items-center gap-1 text-sm font-semibold"
               >
                 Live
                 <ArrowUpRightIcon className="size-3.5" aria-hidden="true" />
@@ -116,7 +116,7 @@ export function ProjectCard({
                 href={project.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="tape-link relative z-20 inline-flex items-center gap-1 font-semibold text-sm"
+                className="tape-link relative z-20 inline-flex items-center gap-1 text-sm font-semibold"
               >
                 Source
                 <ArrowUpRightIcon className="size-3.5" aria-hidden="true" />
