@@ -15,7 +15,7 @@ export function ArticleHeader({ article }: ArticleHeaderProps) {
   return (
     <header className="space-y-6 pt-14 pb-10 sm:pt-20">
       <h1 className="type-title">{article.title}</h1>
-      <p className="flex flex-wrap gap-x-3 text-muted-foreground text-sm tabular-nums">
+      <p className="text-muted-foreground flex flex-wrap gap-x-3 text-sm tabular-nums">
         <time dateTime={new Date(article.date).toISOString()}>
           {formatDate(article.date)}
         </time>
@@ -30,7 +30,7 @@ export function ArticleHeader({ article }: ArticleHeaderProps) {
         <span>{article.metadata.readingTime} min read</span>
         <span>{article.metadata.wordCount.toLocaleString('en-US')} words</span>
       </p>
-      <p className="text-lg text-muted-foreground sm:text-xl">
+      <p className="text-muted-foreground text-lg sm:text-xl">
         {article.description}
       </p>
       <div className="flex flex-wrap gap-1.5">

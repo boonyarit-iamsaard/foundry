@@ -21,7 +21,7 @@ export function PageHeader({
     >
       <h1 className="type-display">{title}</h1>
       {description ? (
-        <p className="max-w-[56ch] text-lg text-muted-foreground sm:text-xl">
+        <p className="text-muted-foreground max-w-[56ch] text-lg sm:text-xl">
           {description}
         </p>
       ) : null}

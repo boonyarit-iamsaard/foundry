@@ -32,7 +32,7 @@ export function AppHeader() {
       />
       <header
         className={cn(
-          'sticky top-0 z-30 w-full border-b bg-board transition-colors duration-200',
+          'bg-board sticky top-0 z-30 w-full border-b transition-colors duration-200',
           isScrolled ? 'border-rim' : 'border-transparent',
         )}
       >
@@ -42,7 +42,7 @@ export function AppHeader() {
             className="flex items-center"
             aria-label={`${appConfig.title}, home`}
           >
-            <span className="relative block size-8 shrink-0 overflow-hidden rounded-[3px] border border-rim">
+            <span className="border-rim relative block size-8 shrink-0 overflow-hidden rounded-[3px] border">
               <Image
                 src={profile}
                 alt=""
@@ -60,11 +60,11 @@ export function AppHeader() {
               )}
             >
               <span className="min-w-0 overflow-hidden">
-                <span className="flex items-baseline gap-2.5 whitespace-nowrap pl-3">
-                  <span className="font-display font-extrabold text-[1.375rem] uppercase leading-none tracking-[0.03em]">
+                <span className="flex items-baseline gap-2.5 pl-3 whitespace-nowrap">
+                  <span className="font-display text-[1.375rem] leading-none font-extrabold tracking-[0.03em] uppercase">
                     {appConfig.title}
                   </span>
-                  <span className="hidden text-muted-foreground text-sm leading-none lg:inline">
+                  <span className="text-muted-foreground hidden text-sm leading-none lg:inline">
                     Software Engineer
                   </span>
                 </span>
@@ -87,7 +87,7 @@ export function AppHeader() {
                           'stamp inline-flex h-9 items-center rounded-sm border-2 px-3 transition-colors duration-200',
                           current
                             ? 'border-tape-edge bg-tape text-tape-ink'
-                            : 'border-transparent text-foreground hover:bg-foreground/8',
+                            : 'text-foreground hover:bg-foreground/8 border-transparent',
                         )}
                       >
                         {item.label}

@@ -42,14 +42,14 @@ export function MobileNavDrawer({
   return (
     <Drawer direction="left" open={open} onOpenChange={onOpenChange} autoFocus>
       <DrawerContent
-        className="flex flex-col border-rim border-r bg-board shadow-none"
+        className="border-rim bg-board flex flex-col border-r shadow-none"
         onCloseAutoFocus={(event) => {
           event.preventDefault();
           onReturnFocus();
         }}
       >
         <DrawerHeader className="bg-board">
-          <DrawerTitle className="text-left font-display font-extrabold text-xl uppercase tracking-[0.03em]">
+          <DrawerTitle className="font-display text-left text-xl font-extrabold tracking-[0.03em] uppercase">
             <Link href="/" onClick={close}>
               {appConfig.title}
             </Link>
@@ -68,7 +68,7 @@ export function MobileNavDrawer({
                 href={item.href}
                 aria-current={current ? 'page' : undefined}
                 className={cn(
-                  'flex items-center rounded-sm border border-rim px-4 py-3 font-bold font-display text-lg uppercase tracking-[0.08em]',
+                  'border-rim font-display flex items-center rounded-sm border px-4 py-3 text-lg font-bold tracking-[0.08em] uppercase',
                   current ? 'bg-tape text-tape-ink' : 'bg-plate',
                 )}
                 onClick={close}
@@ -87,7 +87,7 @@ export function MobileNavDrawer({
             <ResumeDownloadButton size="lg" className="bg-plate" />
           </div>
         </nav>
-        <div className="flex items-center justify-between border-rim border-t bg-board p-4">
+        <div className="border-rim bg-board flex items-center justify-between border-t p-4">
           <span className="stamp text-muted-foreground text-xs">Theme</span>
           <ThemeToggle />
         </div>

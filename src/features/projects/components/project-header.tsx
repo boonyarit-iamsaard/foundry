@@ -23,7 +23,7 @@ export function ProjectHeader({ project }: ProjectHeaderProps) {
           Since {formatDate(project.date)}
         </p>
       </div>
-      <p className="text-lg text-muted-foreground sm:text-xl">
+      <p className="text-muted-foreground text-lg sm:text-xl">
         {project.description}
       </p>
       <div className="flex flex-wrap items-center gap-x-6 gap-y-3">

@@ -7,7 +7,7 @@ import { cva } from 'class-variance-authority';
 import { cn } from '@/common/helpers/cn';
 
 const buttonVariants = cva(
-  "inline-flex shrink-0 cursor-pointer items-center justify-center gap-2 whitespace-nowrap rounded-sm font-bold font-display text-[0.9375rem] uppercase tracking-[0.08em] transition-[background-color,color,translate] duration-200 ease-lift disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive [&_svg:not([class*='size-'])]:size-4 [&_svg]:pointer-events-none [&_svg]:shrink-0",
+  "font-display ease-lift aria-invalid:border-destructive inline-flex shrink-0 cursor-pointer items-center justify-center gap-2 rounded-sm text-[0.9375rem] font-bold tracking-[0.08em] whitespace-nowrap uppercase transition-[background-color,color,translate] duration-200 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4",
   {
     variants: {
       variant: {
@@ -16,12 +16,12 @@ const buttonVariants = cva(
         destructive:
           'bg-destructive text-destructive-foreground hover:bg-destructive/90',
         outline:
-          'border-2 border-foreground bg-transparent hover:bg-foreground hover:text-background',
+          'border-foreground hover:bg-foreground hover:text-background border-2 bg-transparent',
         secondary:
           'bg-secondary text-secondary-foreground hover:bg-secondary/70',
         tape: 'bg-tape text-tape-ink hover:bg-tape/85 active:translate-y-px',
         ghost: 'hover:bg-foreground/8',
-        link: 'tape-link h-auto px-0 text-foreground',
+        link: 'tape-link text-foreground h-auto px-0',
       },
       size: {
         default: 'h-10 px-4 has-[>svg]:px-3.5',

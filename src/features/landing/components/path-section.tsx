@@ -32,7 +32,7 @@ export function PathSection() {
           </div>
         </div>
         <div className="border-rim border-t p-6 sm:p-10 lg:col-span-5 lg:border-t-0 lg:border-l">
-          <h3 className="stamp mb-6 text-muted-foreground">What I build</h3>
+          <h3 className="stamp text-muted-foreground mb-6">What I build</h3>
           <div className="max-w-[46ch] space-y-4 text-lg leading-relaxed">
             <p>
               Mostly the parts of a product you don&apos;t see: APIs, services

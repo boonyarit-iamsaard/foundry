@@ -21,7 +21,7 @@ export function AuthorSlot({
       plateClassName="grid gap-6 p-6 sm:grid-cols-[1fr_auto] sm:items-end sm:p-8"
     >
       <div className="space-y-3">
-        <h2 className="font-bold font-display text-[1.875rem] uppercase leading-[0.95]">
+        <h2 className="font-display text-[1.875rem] leading-[0.95] font-bold uppercase">
           {heading}
         </h2>
         <p className="max-w-[52ch] text-lg leading-snug">

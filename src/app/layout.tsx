@@ -43,7 +43,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
     <html lang="en" suppressHydrationWarning>
       <body
         className={cn(
-          'relative flex min-h-dvh flex-col bg-background font-sans text-foreground antialiased',
+          'bg-background text-foreground relative flex min-h-dvh flex-col font-sans antialiased',
           fontSans.variable,
           fontDisplay.variable,
           fontStencil.variable,

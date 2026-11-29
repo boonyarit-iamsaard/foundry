@@ -75,7 +75,7 @@ export function Slot({
       data-slot="slot"
       data-slot-code={code}
       className={cn(
-        'group/slot relative rounded-lg border-rim p-1.5 has-[[data-slot-link]:focus-visible]:outline-2 has-[[data-slot-link]:focus-visible]:outline-ring has-[[data-slot-link]:focus-visible]:outline-offset-4',
+        'group/slot border-rim has-[[data-slot-link]:focus-visible]:outline-ring relative rounded-lg p-1.5 has-[[data-slot-link]:focus-visible]:outline-2 has-[[data-slot-link]:focus-visible]:outline-offset-4',
         lineClasses[line],
         className,
       )}
@@ -89,7 +89,7 @@ export function Slot({
       <div
         aria-hidden="true"
         className={cn(
-          'absolute inset-1.5 flex items-end justify-end bg-paint px-2 pb-0.5',
+          'bg-paint absolute inset-1.5 flex items-end justify-end px-2 pb-0.5',
           plateRadius,
         )}
       >
@@ -99,10 +99,10 @@ export function Slot({
       </div>
       <div
         className={cn(
-          'relative z-10 h-full bg-plate text-card-foreground',
+          'bg-plate text-card-foreground relative z-10 h-full',
           plateRadius,
           lift &&
-            'transition-[translate,box-shadow] duration-500 ease-lift group-hover/slot:shadow-(--lift-shadow) group-has-[[data-slot-link]:focus-visible]/slot:shadow-(--lift-shadow) motion-safe:group-has-[[data-slot-link]:focus-visible]/slot:-translate-x-1 motion-safe:group-has-[[data-slot-link]:focus-visible]/slot:-translate-y-5 motion-safe:group-hover/slot:-translate-x-1 motion-safe:group-hover/slot:-translate-y-5',
+            'ease-lift transition-[translate,box-shadow] duration-500 group-hover/slot:shadow-(--lift-shadow) group-has-[[data-slot-link]:focus-visible]/slot:shadow-(--lift-shadow) motion-safe:group-hover/slot:-translate-x-1 motion-safe:group-hover/slot:-translate-y-5 motion-safe:group-has-[[data-slot-link]:focus-visible]/slot:-translate-x-1 motion-safe:group-has-[[data-slot-link]:focus-visible]/slot:-translate-y-5',
           plateClassName,
         )}
       >
@@ -155,7 +155,7 @@ export function SlotLineSample({ line }: SlotLineSampleProps) {
   return (
     <span
       aria-hidden="true"
-      className={cn('inline-block w-6 border-rim', sampleClasses[line])}
+      className={cn('border-rim inline-block w-6', sampleClasses[line])}
     />
   );
 }
@@ -173,7 +173,7 @@ export function EmptySlot({ code, className, children }: EmptySlotProps) {
   return (
     <div
       className={cn(
-        'relative rounded-lg border border-rim border-solid p-1.5 [--slot-line:1px]',
+        'border-rim relative rounded-lg border border-solid p-1.5 [--slot-line:1px]',
         className,
       )}
     >
@@ -182,7 +182,7 @@ export function EmptySlot({ code, className, children }: EmptySlotProps) {
       ) : null}
       <div
         className={cn(
-          'flex h-full items-center justify-center bg-paint p-6 text-paint-ink',
+          'bg-paint text-paint-ink flex h-full items-center justify-center p-6',
           plateRadius,
         )}
       >
