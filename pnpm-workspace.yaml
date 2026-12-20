@@ -35,3 +35,8 @@ overrides:
   # declares glob ^13. glob 14 brings minimatch 11. Drop this once react-email
   # accepts glob 14.
   react-email>glob: ^14.0.3
+  # GHSA-rfgr-cjwv-66j6 needs semver 6.3.2; @babel/core and
+  # @babel/helper-compilation-targets (via next > styled-jsx) still resolve
+  # 6.3.1. Drop these once their ranges pick up >=6.3.2.
+  '@babel/core>semver': ^6.3.2
+  '@babel/helper-compilation-targets>semver': ^6.3.2
