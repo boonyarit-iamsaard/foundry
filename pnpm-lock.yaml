@@ -31,7 +31,7 @@ importers:
         version: 3.1.1(@types/react@19.3.4)(react@19.3.1)
       '@next-safe-action/adapter-react-hook-form':
         specifier: ^2.1.0
-        version: 2.1.0(@hookform/resolvers@7.0.7(ajv-formats@3.0.1)(ajv@8.20.0)(react-hook-form@7.93.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7))(next-safe-action@8.7.3(next@16.5.3(@babel/core@7.29.7(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@24.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(next@16.5.3(@babel/core@7.29.7(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@24.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.93.0(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)
+        version: 2.1.0(@hookform/resolvers@7.0.7(ajv-formats@3.0.1)(ajv@8.20.0)(react-hook-form@7.93.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7))(next-safe-action@8.7.5(next@16.5.3(@babel/core@7.29.7(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@24.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(next@16.5.3(@babel/core@7.29.7(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@24.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.93.0(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)
       '@next/mdx':
         specifier: ^16.5.3
         version: 16.5.3(@mdx-js/loader@3.1.1(supports-color@7.2.0))(@mdx-js/react@3.1.1(@types/react@19.3.4)(react@19.3.1))
@@ -72,8 +72,8 @@ importers:
         specifier: ^16.5.3
         version: 16.5.3(@babel/core@7.29.7(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@24.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       next-safe-action:
-        specifier: ^8.7.3
-        version: 8.7.3(next@16.5.3(@babel/core@7.29.7(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@24.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^8.7.5
+        version: 8.7.5(next@16.5.3(@babel/core@7.29.7(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@24.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       next-themes:
         specifier: ^0.4.6
         version: 0.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -2818,8 +2818,8 @@ packages:
     resolution: {integrity: sha512-+EUsqGPLsM+j/zdChZjsnX51g4XrHFOIXwfnCVPGlQk/k5giakcKsuxCObBRu6DSm9opw/O6slWbJdghQM4bBg==}
     engines: {node: '>= 0.6'}
 
-  next-safe-action@8.7.3:
-    resolution: {integrity: sha512-tz6wMMBOSGyEclSDChpj5izLLErUbwqcufXN4a6lyD83pgPni9GWVniLH0zEzPWcKIkkyEiQyrjOhWcqxBKy6A==}
+  next-safe-action@8.7.5:
+    resolution: {integrity: sha512-HYHn7JZCEhwBMO3wFmKzKhxIi8Eru/jaX5KCvf1lU65cIWTkLgzFwUp8t3RI8I1JXWofVDJnVg+mXmhf35rF2g==}
     engines: {node: '>=18.17'}
     peerDependencies:
       next: '>= 14.0.0'
@@ -4132,11 +4132,11 @@ snapshots:
       '@types/react': 19.3.4
       react: 19.3.1
 
-  '@next-safe-action/adapter-react-hook-form@2.1.0(@hookform/resolvers@7.0.7(ajv-formats@3.0.1)(ajv@8.20.0)(react-hook-form@7.93.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7))(next-safe-action@8.7.3(next@16.5.3(@babel/core@7.29.7(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@24.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(next@16.5.3(@babel/core@7.29.7(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@24.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.93.0(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)':
+  '@next-safe-action/adapter-react-hook-form@2.1.0(@hookform/resolvers@7.0.7(ajv-formats@3.0.1)(ajv@8.20.0)(react-hook-form@7.93.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7))(next-safe-action@8.7.5(next@16.5.3(@babel/core@7.29.7(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@24.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(next@16.5.3(@babel/core@7.29.7(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@24.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react-hook-form@7.93.0(@types/react@19.3.4)(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@hookform/resolvers': 7.0.7(ajv-formats@3.0.1)(ajv@8.20.0)(react-hook-form@7.93.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7)
       next: 16.5.3(@babel/core@7.29.7(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@24.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      next-safe-action: 8.7.3(next@16.5.3(@babel/core@7.29.7(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@24.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      next-safe-action: 8.7.5(next@16.5.3(@babel/core@7.29.7(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@24.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       react-hook-form: 7.93.0(@types/react@19.3.4)(react@19.3.1)
@@ -5875,7 +5875,7 @@ snapshots:
 
   negotiator@0.6.3: {}
 
-  next-safe-action@8.7.3(next@16.5.3(@babel/core@7.29.7(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@24.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  next-safe-action@8.7.5(next@16.5.3(@babel/core@7.29.7(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@24.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       next: 16.5.3(@babel/core@7.29.7(supports-color@7.2.0))(@playwright/test@1.66.0)(@types/node@24.19.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
