@@ -40,3 +40,7 @@ overrides:
   # 6.3.1. Drop these once their ranges pick up >=6.3.2.
   '@babel/core>semver': ^6.3.2
   '@babel/helper-compilation-targets>semver': ^6.3.2
+  # GHSA fixes need domutils 4.1.0+; htmlparser2 (via @react-email/render >
+  # html-to-text) still declares ^3. Drop this once htmlparser2 picks up
+  # domutils 4.
+  'htmlparser2>domutils': ^4.1.0
